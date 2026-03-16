@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hola, soy Karely
 
-<!--
-**Karely19/Karely19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Ingeniería en Sistemas  
+💻 Interesada en la programación y el desarrollo de software  
+📚 Actualmente aprendiendo nuevas tecnologías y mejorando mis habilidades en programación.
 
-Here are some ideas to get you started:
+## 🚀 Sobre mí
+Soy estudiante de Ingeniería en Sistemas con interés en aprender sobre programación, lógica computacional y desarrollo de proyectos tecnológicos.  
+Me gusta explorar nuevas herramientas y mejorar constantemente mis habilidades en el área de la tecnología.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Actualmente aprendiendo
+- Programación
+- Lógica y algoritmos
+- Uso de Git y GitHub
+- Desarrollo de proyectos de software
